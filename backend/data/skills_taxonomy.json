@@ -1,0 +1,211 @@
+{
+    "Cloud": [
+        {
+            "canonical": "aws",
+            "aliases": [
+                "amazon web services",
+                "aws cloud"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "azure",
+            "aliases": [
+                "microsoft azure",
+                "azure cloud"
+            ],
+            "weight": 1
+        },
+        {
+            "canonical": "gcp",
+            "aliases": [
+                "google cloud",
+                "google cloud platform"
+            ],
+            "weight": 1
+        }
+    ],
+    "Data": [
+        {
+            "canonical": "python",
+            "aliases": [
+                "py",
+                "python3"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "sql",
+            "aliases": [
+                "mysql",
+                "postgresql",
+                "oracle",
+                "plsql",
+                "t-sql"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "machine learning",
+            "aliases": [
+                "ml",
+                "deep learning",
+                "dl",
+                "artificial intelligence",
+                "ai"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "apache spark",
+            "aliases": [
+                "spark",
+                "pyspark"
+            ],
+            "weight": 1
+        }
+    ],
+    "DevOps": [
+        {
+            "canonical": "kubernetes",
+            "aliases": [
+                "k8s",
+                "k3s"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "docker",
+            "aliases": [
+                "containerization",
+                "containers"
+            ],
+            "weight": 1
+        },
+        {
+            "canonical": "ci/cd",
+            "aliases": [
+                "continuous integration",
+                "continuous deployment",
+                "jenkins",
+                "gitlab ci",
+                "github actions"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "terraform",
+            "aliases": [
+                "tf",
+                "infrastructure as code",
+                "iac"
+            ],
+            "weight": 2
+        }
+    ],
+    "Programming": [
+        {
+            "canonical": "java",
+            "aliases": [
+                "j2ee",
+                "java 11",
+                "java 17"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "javascript",
+            "aliases": [
+                "js",
+                "es6"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "typescript",
+            "aliases": [
+                "ts"
+            ],
+            "weight": 1
+        },
+        {
+            "canonical": "c#",
+            "aliases": [
+                "csharp",
+                ".net",
+                "dotnet"
+            ],
+            "weight": 2
+        }
+    ],
+    "Frontend": [
+        {
+            "canonical": "react",
+            "aliases": [
+                "reactjs",
+                "react.js"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "angular",
+            "aliases": [
+                "angularjs",
+                "angular 14"
+            ],
+            "weight": 1
+        },
+        {
+            "canonical": "vue",
+            "aliases": [
+                "vuejs",
+                "vue.js"
+            ],
+            "weight": 1
+        }
+    ],
+    "Backend": [
+        {
+            "canonical": "node.js",
+            "aliases": [
+                "node",
+                "nodejs"
+            ],
+            "weight": 1
+        },
+        {
+            "canonical": "spring boot",
+            "aliases": [
+                "spring",
+                "springboot"
+            ],
+            "weight": 2
+        },
+        {
+            "canonical": "django",
+            "aliases": [
+                "django rest framework"
+            ],
+            "weight": 1
+        }
+    ],
+    "Methods": [
+        {
+            "canonical": "agile",
+            "aliases": [
+                "scrum",
+                "kanban",
+                "sprints"
+            ],
+            "weight": 1
+        },
+        {
+            "canonical": "microservices",
+            "aliases": [
+                "soa",
+                "micro-services"
+            ],
+            "weight": 2
+        }
+    ]
+}

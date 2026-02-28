@@ -1,0 +1,62 @@
+[
+    {
+        "id": "t1",
+        "title": "Cloud Infrastructure Migration & Modernization",
+        "organization": "National Bank of Tunisia",
+        "budget": "200,000 EUR",
+        "deadline": "2026-03-31",
+        "location": "Tunis",
+        "contract_type": "Forfait",
+        "description": "We are seeking proposals for a comprehensive cloud infrastructure migration and modernization project. The selected vendor shall migrate existing on-premise data centers to a secure, scalable cloud environment.\n\nRequirements:\n- Design and implement a cloud-native architecture.\n- Strong expertise in hybrid cloud strategy (AWS and Azure).\n- Experience migrating containerized workloads.\n- CI/CD pipeline creation for automated deployments.\n- Comprehensive implementation of security controls.\n- Experience applying Infrastructure as code using Terraform.\n\nMust Have:\n- Minimum 5+ years of experience in enterprise migrations.\n- Proven expertise in AWS, Kubernetes, Terraform, and CI/CD operations.\n\nNice to Have:\n- Knowledge of Azure.\n- Certifications in cloud architecture."
+    },
+    {
+        "id": "t2",
+        "title": "AI-Powered Customer Analytics Platform",
+        "organization": "Telecom Operator",
+        "budget": "350,000 EUR",
+        "deadline": "2026-04-15",
+        "location": "Remote",
+        "contract_type": "Régie",
+        "description": "The client requires the development of an advanced AI-powered platform to analyze customer behavior and predict churn rates in real-time.\n\nProfile required: Lead Data Engineer / Machine Learning Specialist.\n\nResponsibilities:\n- Design big data architectures.\n- Implement predictive models.\n\nMust Have:\n- 7+ years of experience.\n- Deep technical knowledge of Python, SQL, and Machine Learning algorithms.\n- Experience with Apache Spark for large datasets.\n- Proven track record delivering AI workloads in production environments.\n\nNice to Have:\n- Data engineering certifications.\n- Experience with Kafka or real-time streaming."
+    },
+    {
+        "id": "t3",
+        "title": "E-Commerce Platform Redesign",
+        "organization": "Retail Group EMEA",
+        "budget": "120,000 EUR",
+        "deadline": "2026-05-01",
+        "location": "Remote / Tunis",
+        "contract_type": "Régie",
+        "description": "We are looking for a senior fullstack developer to lead the redesign of our digital commerce platform serving 2M+ users across 5 countries.\n\nThe project involves creating a modern, responsive frontend application and optimizing the backend microservices architecture.\n\nMust Have:\n- Expert-level knowledge of React, TypeScript, and Node.js.\n- Experience with GraphQL and REST API design.\n- Strong proficiency in SQL and MongoDB databases.\n- Containerization expertise (Docker).\n- 3+ years in e-commerce or high-traffic web applications.\n\nNice to Have:\n- Experience with Next.js or Nuxt.js.\n- Familiarity with event-driven architectures (Kafka, RabbitMQ).\n- UI/UX design sensibility.\n\nLocation: Remote / Hybrid (Tunis preferred)\nContract: Régie, 6 months renewable"
+    },
+    {
+        "id": "t4",
+        "title": "SOC Setup & Security Audit Program",
+        "organization": "Ministry of Digital Transformation",
+        "budget": "150,000 EUR",
+        "deadline": "2026-03-15",
+        "location": "Tunis",
+        "contract_type": "Forfait",
+        "description": "The Ministry seeks a seasoned cybersecurity consultant to establish a Security Operations Center (SOC) and conduct a comprehensive security audit across all digital platforms.\n\nScope:\n- Deploy and configure SIEM solution (Splunk or QRadar).\n- Perform penetration testing on critical government applications.\n- Design and implement IAM policies and Zero Trust architecture.\n- Ensure compliance with ISO 27001 and national security standards.\n- Train internal IT teams on incident response procedures.\n\nMust Have:\n- 5+ years of experience in cybersecurity and penetration testing.\n- SIEM deployment expertise.\n- IAM and compliance knowledge (ISO 27001, GDPR).\n- Strong Python scripting for security automation.\n\nNice to Have:\n- CISSP or CEH certification.\n- Experience with cloud security (AWS, Azure).\n- Government sector experience.\n\nBudget: 150 000 EUR\nDuration: 12 months\nLocation: Tunis, on-site"
+    },
+    {
+        "id": "t5",
+        "title": "Digital Transformation Roadmap & Consulting",
+        "organization": "Insurance Group MENA",
+        "budget": "95,000 EUR",
+        "deadline": "2026-06-30",
+        "location": "Tunis / Remote",
+        "contract_type": "Forfait",
+        "description": "We are seeking an experienced Business Analyst and Agile Coach to lead a 6-month digital transformation consulting engagement.\n\nObjectives:\n- Assess current IT landscape and identify modernization opportunities.\n- Define a 3-year digital transformation roadmap.\n- Coach internal teams on agile methodologies (SAFe framework).\n- Facilitate requirements gathering workshops with business stakeholders.\n- Produce executive-level reports and dashboards (Power BI).\n\nMust Have:\n- 6+ years as a Business Analyst or Product Owner.\n- Strong experience with SAFe or Scrum agile frameworks.\n- Excellent stakeholder management and workshop facilitation skills.\n- Proficiency in requirements documentation and process mapping.\n\nNice to Have:\n- CBAP or CSPO certification.\n- Familiarity with insurance domain.\n- Experience with Power BI for executive reporting.\n\nLocation: Tunis (hybrid, 2 days on-site per week)"
+    },
+    {
+        "id": "t6",
+        "title": "ERP S/4HANA Implementation",
+        "organization": "Manufacturing Company Tunisia",
+        "budget": "280,000 EUR",
+        "deadline": "2026-07-31",
+        "location": "Sfax",
+        "contract_type": "Forfait",
+        "description": "TechManuf seeks an experienced SAP Senior Consultant to lead the full implementation of SAP S/4HANA for our manufacturing and finance operations.\n\nScope:\n- Lead S/4HANA greenfield implementation covering FI/CO, MM, and SD modules.\n- Configure business processes: accounts payable/receivable, controlling, procurement.\n- Data migration from legacy ERP system.\n- End-user training and change management.\n- Integration with existing warehouse management system.\n\nMust Have:\n- Minimum 8+ years of SAP consulting experience.\n- Deep expertise in SAP S/4HANA FI/CO modules.\n- Proven experience leading full-cycle SAP implementations.\n- Strong SQL and ABAP knowledge for customizations.\n\nNice to Have:\n- SAP S/4HANA Finance certification.\n- Industrial / manufacturing sector experience.\n- Knowledge of SAP Activate methodology.\n\nDuration: 18 months\nLocation: Sfax (on-site)"
+    }
+]

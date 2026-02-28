@@ -1,0 +1,22 @@
+# ── Web Framework ────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+python-multipart>=0.0.9
+
+# ── Machine Learning / NLP ───────────────────────────────────
+sentence-transformers>=2.7.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# ── BM25 Ranking ─────────────────────────────────────────────
+rank-bm25>=0.2.2
+
+# ── HTTP Client (for optional Groq/OpenAI LLM NER) ──────────
+requests>=2.31.0
+pypdf>=4.2.0
+python-docx>=1.1.2
+pytest>=8.3.0
+
+# ── Standard Library modules (no install needed) ─────────────
+# re, json, math, time, os, pathlib, typing, collections, urllib

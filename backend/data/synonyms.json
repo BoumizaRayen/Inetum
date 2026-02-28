@@ -1,0 +1,101 @@
+{
+    "python": [
+        "py",
+        "python3",
+        "python2"
+    ],
+    "javascript": [
+        "js",
+        "ecmascript",
+        "es6",
+        "es2015"
+    ],
+    "typescript": [
+        "ts"
+    ],
+    "react": [
+        "reactjs",
+        "react.js"
+    ],
+    "angular": [
+        "angularjs",
+        "angular2",
+        "angular4"
+    ],
+    "vue": [
+        "vuejs",
+        "vue.js"
+    ],
+    "nodejs": [
+        "node",
+        "node.js"
+    ],
+    "docker": [
+        "containerization"
+    ],
+    "kubernetes": [
+        "k8s",
+        "kube"
+    ],
+    "postgresql": [
+        "postgres",
+        "pgsql"
+    ],
+    "mongodb": [
+        "mongo"
+    ],
+    "elasticsearch": [
+        "elastic",
+        "es"
+    ],
+    "tensorflow": [
+        "tf"
+    ],
+    "pytorch": [
+        "torch"
+    ],
+    "scikit-learn": [
+        "sklearn"
+    ],
+    "machine learning": [
+        "ml"
+    ],
+    "deep learning": [
+        "dl"
+    ],
+    "natural language processing": [
+        "nlp"
+    ],
+    "computer vision": [
+        "cv"
+    ],
+    "aws": [
+        "amazon web services"
+    ],
+    "azure": [
+        "microsoft azure"
+    ],
+    "gcp": [
+        "google cloud",
+        "google cloud platform"
+    ],
+    "cicd": [
+        "ci/cd",
+        "continuous integration",
+        "continuous deployment"
+    ],
+    "devops": [
+        "dev ops"
+    ],
+    "api": [
+        "rest api",
+        "restful api"
+    ],
+    "microservices": [
+        "micro services",
+        "micro-services"
+    ],
+    "devtools": [
+        "developer tools"
+    ]
+}

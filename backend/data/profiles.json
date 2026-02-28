@@ -1,0 +1,376 @@
+[
+    {
+        "id": "p1",
+        "full_name": "Sarah Ben Ali",
+        "title": "Senior Cloud Architect",
+        "avatar_initials": "SB",
+        "skills": [
+            "aws",
+            "kubernetes",
+            "terraform",
+            "python",
+            "agile",
+            "microservices",
+            "docker",
+            "ci/cd",
+            "azure",
+            "gcp"
+        ],
+        "years_experience": 8,
+        "certifications": [
+            "AWS Certified Solutions Architect",
+            "CKA",
+            "Terraform Associate"
+        ],
+        "location": "Tunis",
+        "availability": "Disponible immédiatement",
+        "domains": [
+            "Cloud",
+            "DevOps",
+            "Infrastructure"
+        ],
+        "summary_text": "Experienced Cloud Architect with 8 years specializing in designing and migrating scalable enterprise workloads to AWS. Strong background in Infrastructure as Code using Terraform and container orchestration with Kubernetes. Led 3 major cloud migration programs for banking and telecom clients."
+    },
+    {
+        "id": "p2",
+        "full_name": "Karim Dridi",
+        "title": "Lead Data Engineer",
+        "avatar_initials": "KD",
+        "skills": [
+            "python",
+            "sql",
+            "apache spark",
+            "aws",
+            "machine learning",
+            "airflow",
+            "kafka",
+            "docker",
+            "databricks"
+        ],
+        "years_experience": 10,
+        "certifications": [
+            "AWS Data Analytics",
+            "Google Professional Data Engineer",
+            "Databricks Spark"
+        ],
+        "location": "Paris",
+        "availability": "Disponible",
+        "domains": [
+            "Data",
+            "AI/ML",
+            "Cloud"
+        ],
+        "summary_text": "Lead Data Engineer with a decade of experience building robust data pipelines and data lakes on AWS. Expert in Python, complex SQL transformations, and Apache Spark for big data processing. Delivered real-time analytics platforms serving 10M+ daily events."
+    },
+    {
+        "id": "p3",
+        "full_name": "Yasmine Trabelsi",
+        "title": "Senior Fullstack Developer",
+        "avatar_initials": "YT",
+        "skills": [
+            "javascript",
+            "typescript",
+            "react",
+            "node.js",
+            "docker",
+            "sql",
+            "mongodb",
+            "graphql",
+            "next.js",
+            "postgresql"
+        ],
+        "years_experience": 4,
+        "certifications": [
+            "MongoDB Developer Certification"
+        ],
+        "location": "Tunis",
+        "availability": "Disponible",
+        "domains": [
+            "Web",
+            "Frontend",
+            "Backend"
+        ],
+        "summary_text": "Agile Fullstack Developer highly proficient in the MERN stack. Has delivered multiple high-traffic web applications using React and TypeScript, containerized with Docker. Passionate about clean code and modern UI/UX design patterns."
+    },
+    {
+        "id": "p4",
+        "full_name": "Mehdi Mansour",
+        "title": "DevOps / SRE Engineer",
+        "avatar_initials": "MM",
+        "skills": [
+            "ci/cd",
+            "docker",
+            "kubernetes",
+            "aws",
+            "gcp",
+            "python",
+            "terraform",
+            "ansible",
+            "prometheus",
+            "grafana"
+        ],
+        "years_experience": 5,
+        "certifications": [
+            "GCP Cloud Engineer",
+            "CKA",
+            "AWS DevOps Professional"
+        ],
+        "location": "Lyon",
+        "availability": "Partial",
+        "domains": [
+            "DevOps",
+            "Cloud",
+            "Infrastructure"
+        ],
+        "summary_text": "DevOps Engineer focused on automation and CI/CD pipelines. Extensive experience managing multi-cloud Kubernetes clusters (AWS & GCP) and scripting automation workflows in Python. Expert in GitOps practices with ArgoCD and Flux."
+    },
+    {
+        "id": "p5",
+        "full_name": "Amira Chaouch",
+        "title": "AI/ML Engineer",
+        "avatar_initials": "AC",
+        "skills": [
+            "python",
+            "machine learning",
+            "deep learning",
+            "tensorflow",
+            "pytorch",
+            "nlp",
+            "docker",
+            "aws",
+            "huggingface",
+            "langchain"
+        ],
+        "years_experience": 6,
+        "certifications": [
+            "TensorFlow Developer Certificate",
+            "AWS Machine Learning Specialty",
+            "Deep Learning Specialization"
+        ],
+        "location": "Tunis",
+        "availability": "Disponible immédiatement",
+        "domains": [
+            "AI/ML",
+            "NLP",
+            "Data Science"
+        ],
+        "summary_text": "AI/ML Engineer with 6 years of experience building production NLP systems and computer vision models. Expert in transformer architectures (BERT, GPT), fine-tuning, and deploying ML models at scale using SageMaker and Docker. Published researcher in NLP."
+    },
+    {
+        "id": "p6",
+        "full_name": "Rami Bouazizi",
+        "title": "Cybersecurity Consultant",
+        "avatar_initials": "RB",
+        "skills": [
+            "security",
+            "pentest",
+            "siem",
+            "iam",
+            "compliance",
+            "python",
+            "aws",
+            "zero trust",
+            "forensics"
+        ],
+        "years_experience": 7,
+        "certifications": [
+            "CISSP",
+            "CEH",
+            "ISO 27001 Lead Auditor",
+            "OSCP"
+        ],
+        "location": "Paris",
+        "availability": "Disponible",
+        "domains": [
+            "Cybersecurity",
+            "Compliance",
+            "Cloud Security"
+        ],
+        "summary_text": "Senior Cybersecurity Consultant with 7 years securing enterprise infrastructures. Expert in penetration testing, SIEM implementation (Splunk, QRadar), and ISO 27001 compliance programs. Has audited 20+ organizations across banking and government sectors."
+    },
+    {
+        "id": "p7",
+        "full_name": "Nour Ayadi",
+        "title": "Scrum Master / Agile Coach",
+        "avatar_initials": "NA",
+        "skills": [
+            "agile",
+            "scrum",
+            "jira",
+            "confluence",
+            "project management",
+            "devops",
+            "safe",
+            "kanban",
+            "coaching"
+        ],
+        "years_experience": 9,
+        "certifications": [
+            "PSM II",
+            "SAFe Agilist",
+            "PMI-ACP"
+        ],
+        "location": "Remote",
+        "availability": "Disponible",
+        "domains": [
+            "Agile",
+            "Project Management",
+            "Coaching"
+        ],
+        "summary_text": "Certified Scrum Master and Agile Coach with 9 years transforming organizations to agile methodologies. Led SAFe implementations for enterprise programs with 50+ developers. Expert in coaching cross-functional teams, facilitating ceremonies, and driving continuous improvement."
+    },
+    {
+        "id": "p8",
+        "full_name": "Ines Kammoun",
+        "title": "Senior SAP Consultant",
+        "avatar_initials": "IK",
+        "skills": [
+            "sap",
+            "erp",
+            "integration",
+            "sql",
+            "business central",
+            "agile",
+            "sap s/4hana",
+            "abap",
+            "fi/co"
+        ],
+        "years_experience": 12,
+        "certifications": [
+            "SAP Certified Application Associate",
+            "SAP S/4HANA Finance",
+            "SAP Activate"
+        ],
+        "location": "Tunis",
+        "availability": "Disponible",
+        "domains": [
+            "ERP",
+            "SAP",
+            "Enterprise Integration"
+        ],
+        "summary_text": "Senior SAP Consultant with 12 years of deep expertise in S/4HANA migrations, FI/CO modules, and enterprise integration. Successfully delivered 15+ SAP implementations across manufacturing, retail, and services industries in the MENA region."
+    },
+    {
+        "id": "p9",
+        "full_name": "Mohamed Jlidi",
+        "title": "Java / Microservices Architect",
+        "avatar_initials": "MJ",
+        "skills": [
+            "java",
+            "spring boot",
+            "microservices",
+            "kafka",
+            "docker",
+            "kubernetes",
+            "postgresql",
+            "rest api",
+            "ci/cd"
+        ],
+        "years_experience": 9,
+        "certifications": [
+            "Oracle Java SE 11 Developer",
+            "Spring Professional",
+            "AWS Developer Associate"
+        ],
+        "location": "Sfax",
+        "availability": "Disponible immédiatement",
+        "domains": [
+            "Backend",
+            "Microservices",
+            "Cloud"
+        ],
+        "summary_text": "Java Architect with 9 years designing and building scalable microservices architectures. Expert in Spring Boot ecosystem, event-driven systems with Kafka, and cloud-native deployment. Delivered high-availability banking and insurance platforms processing 1M+ TPS."
+    },
+    {
+        "id": "p10",
+        "full_name": "Sonia Gharbi",
+        "title": "Business Analyst / Product Owner",
+        "avatar_initials": "SG",
+        "skills": [
+            "business analysis",
+            "project management",
+            "agile",
+            "jira",
+            "sql",
+            "power bi",
+            "stakeholder management",
+            "requirements engineering"
+        ],
+        "years_experience": 7,
+        "certifications": [
+            "CBAP",
+            "CSPO",
+            "PMI-PBA"
+        ],
+        "location": "Tunis",
+        "availability": "Disponible",
+        "domains": [
+            "Business Analysis",
+            "Agile",
+            "BI/Analytics"
+        ],
+        "summary_text": "Senior Business Analyst and certified Product Owner with 7 years bridging business needs and technical delivery. Expert in requirements elicitation, stakeholder management, and agile product roadmaps. Delivered digital transformation programs for banking and retail clients."
+    },
+    {
+        "id": "p11",
+        "full_name": "Fares Zouari",
+        "title": "Network & Infrastructure Engineer",
+        "avatar_initials": "FZ",
+        "skills": [
+            "cisco",
+            "networking",
+            "firewalls",
+            "sd-wan",
+            "linux",
+            "security",
+            "cloud networking",
+            "monitoring",
+            "ansible"
+        ],
+        "years_experience": 6,
+        "certifications": [
+            "CCNA",
+            "CCNP Security",
+            "CompTIA Network+"
+        ],
+        "location": "Remote",
+        "availability": "Disponible",
+        "domains": [
+            "Networking",
+            "Infrastructure",
+            "Cybersecurity"
+        ],
+        "summary_text": "Network & Infrastructure Engineer with 6 years designing and managing enterprise network architectures. Expert in Cisco technologies, SD-WAN solutions, and network security hardening. Led the network modernization of 3 large data centers."
+    },
+    {
+        "id": "p12",
+        "full_name": "Leila Azizi",
+        "title": "Data Scientist / BI Analyst",
+        "avatar_initials": "LA",
+        "skills": [
+            "python",
+            "r",
+            "machine learning",
+            "power bi",
+            "tableau",
+            "sql",
+            "statistics",
+            "data visualization",
+            "azure ml"
+        ],
+        "years_experience": 5,
+        "certifications": [
+            "Microsoft PL-300 Power BI",
+            "Google Data Analytics",
+            "Python for Data Science"
+        ],
+        "location": "Casablanca",
+        "availability": "Disponible immédiatement",
+        "domains": [
+            "Data Science",
+            "BI/Analytics",
+            "AI/ML"
+        ],
+        "summary_text": "Data Scientist with 5 years transforming raw data into actionable business insights. Expert in Python/R for statistical modeling, Power BI for executive dashboards, and Azure ML for scalable model deployment. Delivered churn prediction models with 92% accuracy for telecom clients."
+    }
+]
